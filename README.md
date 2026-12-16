@@ -62,4 +62,15 @@ npm install
 npm run dev
 ```
 
-Open `http://127.0.0.1:5173/` in your browser. You can click **Try demo account** (`demo@mindcare.ai`) or register a new account.
+### 3. Docker Setup (Backend + PostgreSQL)
+
+If you have Docker Desktop installed, you can run PostgreSQL and the FastAPI backend together:
+
+1. Copy `backend/.env.example` to `backend/.env` and optionally add your `GROQ_API_KEY`.
+2. Start the containers:
+
+```powershell
+docker compose up --build
+```
+
+The FastAPI backend will be available at `http://127.0.0.1:8000` (and PostgreSQL at `127.0.0.1:5432`), with tables and demo data seeded automatically on startup.
