@@ -1,0 +1,66 @@
+:root {
+  /* Warm Paper Light Mode (Default) */
+  --bg-page: #F6F4EF;
+  --bg-surface: #FDFCFA;
+  --bg-subtle: #EFECE4;
+  --border-hairline: #E4E0D8;
+
+  --sage: #3D6B52;
+  --sage-hover: #2F5440;
+  --sage-wash: #E8EFEA;
+
+  --clay: #C46849;
+  --clay-wash: #F9EDE8;
+
+  --ink-primary: #1E2421;
+  --ink-muted: #5E6862;
+
+  --crisis: #B53838;
+  --crisis-hover: #962B2B;
+  --crisis-wash: #FBEAEA;
+
+  --amber-ink: #8A5A19;
+  --amber-wash: #FAF2E4;
+
+  --on-accent: #FDFCFA;
+
+  /* Typography */
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Motion */
+  --ease-tactile: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme='dark'] {
+  /* Night Notebook Dark Mode */
+  --bg-page: #141715;
+  --bg-surface: #1C201E;
+  --bg-subtle: #232825;
+  --border-hairline: #2B312E;
+
+  --sage: #7AB392;
+  --sage-hover: #8EC4A4;
+  --sage-wash: #232E28;
+
+  --clay: #DB7E5E;
+  --clay-wash: #2E221D;
+
+  --ink-primary: #EAECEB;
+  --ink-muted: #97A19B;
+
+  --crisis: #E05A5A;
+  --crisis-hover: #EC7373;
+  --crisis-wash: #2D1D1D;
+
+  --amber-ink: #E2B46D;
+  --amber-wash: #2A241A;
+
+  --on-accent: #141715;
+}

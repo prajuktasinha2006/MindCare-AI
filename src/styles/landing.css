@@ -1,0 +1,204 @@
+.hero-section {
+  padding: 52px 0 46px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 44px;
+  align-items: start;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--sage);
+  margin-bottom: 14px;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.25rem, 4.4vw, 3.3rem);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.hero-desc {
+  font-size: 1.04rem;
+  color: var(--ink-muted);
+  max-width: 500px;
+  margin-bottom: 26px;
+  line-height: 1.65;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.hero-note-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
+.hero-note-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Tactile Today's Check-In Notebook Card */
+.checkin-sheet {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+}
+
+.checkin-sheet-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.checkin-emoji-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 16px 0 18px;
+}
+
+.checkin-emoji-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 13px 6px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  cursor: pointer;
+  transition: transform 0.12s ease, border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.checkin-emoji-btn:hover {
+  border-color: var(--sage);
+  background-color: var(--sage-wash);
+}
+
+.checkin-emoji-btn:active {
+  transform: scale(0.97);
+}
+
+.checkin-emoji-btn.selected {
+  border: 2px solid var(--sage);
+  background-color: var(--sage-wash);
+}
+
+.checkin-sheet-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-hairline);
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+
+/* Staggered Asymmetric Editorial Layout Below */
+.editorial-section {
+  padding: 34px 0 56px;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.asymmetric-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.notebook-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.notebook-row {
+  padding: 16px 0;
+  border-top: 1px solid var(--border-hairline);
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.notebook-row:last-child {
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.notebook-index {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  color: var(--clay);
+  min-width: 26px;
+  padding-top: 2px;
+}
+
+.staggered-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 14px;
+}
+
+.landing-footer {
+  border-top: 1px solid var(--border-hairline);
+  padding: 28px 0 36px;
+}
+
+.footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+@media (max-width: 860px) {
+  .hero-grid,
+  .asymmetric-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .hero-section {
+    padding: 32px 0 36px;
+  }
+  .staggered-stack {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .checkin-emoji-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,19 @@
+# Dependencies & Virtual Environments
+node_modules/
+backend/.venv/
+.venv/
+
+# Build & Cache
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment Secrets (never commit real API keys)
+backend/.env
+.env
+.env.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
