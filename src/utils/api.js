@@ -1,4 +1,5 @@
 const TOKEN_KEY = 'mindcare_token_v1';
+const API_BASE = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '');
 
 export function getAuthToken() {
   try {
@@ -32,9 +33,11 @@ export async function apiRequest(path, { method = 'GET', body, auth = true } = {
     }
   }
 
+  const targetUrl = path.startsWith('http') ? path : `${API_BASE}${path}`;
+
   let response;
   try {
-    response = await fetch(path, {
+    response = await fetch(targetUrl, {
       method,
       headers,
       body: body !== undefined ? JSON.stringify(body) : undefined,
