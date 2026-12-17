@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Music, RefreshCw, Volume2, Square } from 'lucide-react';
-import { apiRequest } from '../../utils/api';
+import { API_BASE, apiRequest } from '../../utils/api';
 import { useApp } from '../../context/AppContext';
 import { MOOD_OPTIONS } from '../../data/wellnessData';
 import PageLoader from '../PageLoader';
@@ -188,7 +188,16 @@ export default function MoodMusicPlayer() {
                       </div>
                     </div>
                   </div>
-                  <audio controls preload="metadata" src={track.previewUrl} style={{ width: '100%' }} />
+                  <audio
+                    controls
+                    preload="metadata"
+                    src={
+                      track.previewUrl.startsWith('http')
+                        ? track.previewUrl
+                        : `${API_BASE}${track.previewUrl}`
+                    }
+                    style={{ width: '100%' }}
+                  />
                 </div>
               ))}
             </div>

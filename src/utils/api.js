@@ -1,5 +1,5 @@
 const TOKEN_KEY = 'mindcare_token_v1';
-const API_BASE = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '');
+export const API_BASE = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '');
 
 export function getAuthToken() {
   try {
