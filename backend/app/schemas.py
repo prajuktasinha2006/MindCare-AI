@@ -133,3 +133,24 @@ class DailyPlanOut(BaseModel):
     preferences: List[str]
     variantSeed: int
     items: List[PlanItemOut]
+
+
+# Games
+class GameSessionCreate(BaseModel):
+    gameId: str = Field(..., pattern="^(bubble|difference|emoji)$")
+    level: int = Field(default=1, ge=1, le=20)
+    score: int = Field(default=0, ge=0, le=100000)
+    moves: int = Field(default=0, ge=0, le=10000)
+    durationSeconds: int = Field(default=0, ge=0, le=86400)
+    completed: bool = True
+
+
+class GameSessionOut(BaseModel):
+    id: str
+    gameId: str
+    level: int
+    score: int
+    moves: int
+    durationSeconds: int
+    completed: bool
+    createdAt: datetime

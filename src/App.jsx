@@ -14,6 +14,7 @@ const CalmSpacePage = lazy(() => import('./pages/CalmSpacePage'));
 const WellnessPlanPage = lazy(() => import('./pages/WellnessPlanPage'));
 const ChatPage = lazy(() => import('./pages/ChatPage'));
 const WellnessPage = lazy(() => import('./pages/WellnessPage'));
+const GamesPage = lazy(() => import('./pages/GamesPage'));
 const SupportPage = lazy(() => import('./pages/SupportPage'));
 
 function ProtectedRoute({ children }) {
@@ -112,6 +113,14 @@ function AppRoutes() {
           element={
             <ProtectedRoute>
               <WellnessPage />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/games"
+          element={
+            <ProtectedRoute>
+              <GamesPage />
             </ProtectedRoute>
           }
         />

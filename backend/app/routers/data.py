@@ -6,6 +6,7 @@ from ..database import get_db
 from ..models import (
     ChatMessage,
     DailyPlan,
+    GameSession,
     JournalEntry,
     MoodEntry,
     User,
@@ -43,6 +44,7 @@ def clear_user_data(
     db.query(JournalEntry).filter(JournalEntry.user_id == current_user.id).delete()
     db.query(ChatMessage).filter(ChatMessage.user_id == current_user.id).delete()
     db.query(UserWellnessState).filter(UserWellnessState.user_id == current_user.id).delete()
+    db.query(GameSession).filter(GameSession.user_id == current_user.id).delete()
 
     existing_plan = db.query(DailyPlan).filter(DailyPlan.user_id == current_user.id).first()
     if existing_plan:

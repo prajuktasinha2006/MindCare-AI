@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#F6F4EF"/>
+  <rect x="60" y="250" width="480" height="110" rx="12" fill="#DFD7C8"/>
+  <rect x="120" y="135" width="160" height="115" rx="8" fill="#FDFCFA" stroke="#C4BCAE" stroke-width="4"/>
+  <rect x="355" y="180" width="70" height="70" rx="10" fill="#C46849"/>
+  <circle cx="475" cy="215" r="36" fill="#3D6B52"/>
+</svg>

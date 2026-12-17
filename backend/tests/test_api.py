@@ -134,3 +134,23 @@ def test_demo_auth_and_full_crud_flow():
 
     assert client.post("/api/data/load-30day-demo", headers=headers).status_code == 200
     assert len(client.get("/api/moods", headers=headers).json()) == 12
+
+    # Games endpoints
+    diff = client.get("/api/games/find-difference/levels", headers=headers)
+    assert diff.status_code == 200
+    assert len(diff.json()["levels"]) == 3
+
+    deck = client.get("/api/games/emoji-chaos/deck?level=1", headers=headers)
+    assert deck.status_code == 200
+    assert len(deck.json()["emojis"]) == 4
+
+    gs = client.post(
+        "/api/games/sessions",
+        headers=headers,
+        json={"gameId": "bubble", "level": 1, "score": 12, "moves": 12, "durationSeconds": 25, "completed": True},
+    )
+    assert gs.status_code == 201
+
+    gh = client.get("/api/games/history", headers=headers)
+    assert gh.status_code == 200
+    assert len(gh.json()["sessions"]) >= 1

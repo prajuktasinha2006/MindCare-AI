@@ -5,7 +5,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from .config import settings
 from .database import Base, SessionLocal, engine, ensure_postgres_database_exists
-from .routers import auth, chat, data, insights, journals, moods, plan, support, wellness
+from .routers import auth, chat, data, games, insights, journals, moods, plan, support, wellness
 from .seed import seed_database
 
 logger = logging.getLogger("mindcare")
@@ -59,6 +59,7 @@ app.include_router(plan.router)
 app.include_router(insights.router)
 app.include_router(data.router)
 app.include_router(support.router)
+app.include_router(games.router)
 
 
 @app.get("/api/health")

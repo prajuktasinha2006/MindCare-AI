@@ -145,3 +145,17 @@ class CrisisHelpline(Base):
     description = Column(Text, nullable=False)
     is_primary_india = Column(Boolean, default=False, nullable=False)
     sort_order = Column(Integer, default=0, nullable=False)
+
+
+class GameSession(Base):
+    __tablename__ = "game_sessions"
+
+    id = Column(String(64), primary_key=True, index=True)
+    user_id = Column(String(64), ForeignKey("users.id", ondelete="CASCADE"), nullable=False, index=True)
+    game_id = Column(String(32), nullable=False, index=True)  # 'bubble' | 'difference' | 'emoji'
+    level = Column(Integer, default=1, nullable=False)
+    score = Column(Integer, default=0, nullable=False)
+    moves = Column(Integer, default=0, nullable=False)
+    duration_seconds = Column(Integer, default=0, nullable=False)
+    completed = Column(Boolean, default=True, nullable=False)
+    created_at = Column(DateTime(timezone=True), default=utcnow, nullable=False, index=True)

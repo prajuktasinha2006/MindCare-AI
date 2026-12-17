@@ -11,6 +11,8 @@ class Settings(BaseSettings):
     access_token_expire_minutes: int = 60 * 24 * 7  # 7 days
     groq_api_key: str = ""
     groq_model: str = "qwen/qwen3.8-27b"
+    pexels_api_key: str = ""
+    freesound_api_key: str = ""
     cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173"
 
     model_config = SettingsConfigDict(

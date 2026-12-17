@@ -8,6 +8,7 @@ import {
   CalendarCheck,
   MessageCircleHeart,
   Sparkles,
+  Gamepad2,
   LifeBuoy,
   Eye,
   EyeOff,
@@ -31,6 +32,7 @@ const NAV_ITEMS = [
   { to: '/calm', label: 'Calm Space', icon: Wind },
   { to: '/plan', label: 'My Daily Plan', icon: CalendarCheck },
   { to: '/wellness', label: 'Wellness Ideas', icon: Sparkles },
+  { to: '/games', label: 'Wellness Games', icon: Gamepad2 },
   { to: '/chat', label: 'AI Chat Companion', icon: MessageCircleHeart },
 ];
 
